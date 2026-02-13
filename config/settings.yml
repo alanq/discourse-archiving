@@ -1,0 +1,21 @@
+plugins:
+  archiving_enabled:
+    default: false
+    client: true
+    type: ":bool"
+    description: "Enable the archiving system"
+  archiving_prefix:
+    default: ''
+    client: true
+    type: ":string"
+    description: "Prefix identifiers of archives with"
+  archiving_minimum_age_months:
+    default: 1
+    client: true
+    type: ":integer"
+    description: "Archive topics older than n months"
+  archiving_git_repo_url:
+    default: ''
+    client: true
+    type: ":string"
+    description: "Address of git repository for archives"

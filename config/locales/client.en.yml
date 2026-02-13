@@ -1,0 +1,11 @@
+en:
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+  js:
+    archive_processes:
+      title: "CLICK TO ARCHIVE"
+      start_button: "Start Archiving"
+      started_message: "Archiving process started! You'll receive a notification when complete."
+

@@ -1,0 +1,6 @@
+en:
+  site_settings:
+    archiving_enabled: "Enable archiving?"
+    archiving_prefix: "(optional) Prefix identifiers of archives with"
+    archiving_minimum_age_months: "Months after which to archive"
+    archiving_git_repo_url: "Git repo URL for archiving"
