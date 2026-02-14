@@ -1,6 +1,7 @@
 class DiscourseArchiveManager
   # Triggered from a Job or Controller action
   def self.call
+    # TODO add setting to categories
     category_name = Rails.env.production? ? 'The Articles' : 'General'
     archive_category(category_name)
   end
@@ -17,6 +18,7 @@ class DiscourseArchiveManager
     
     topics.each do |topic|
       first_post = topic.first_post
+      byebug
       next unless first_post
       next if first_post.custom_fields['archived_at'] # Skip already archived
       

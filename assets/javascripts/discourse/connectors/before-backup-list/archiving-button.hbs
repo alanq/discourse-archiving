@@ -1,11 +1,11 @@
 <div class="alert alert-info">
-  This top ^^^^^^^^^^^^^ic was created by a member of the
-  <a href="https://discourse.org/team">Discourse Team</a>
+  <DButton
+      @action={{this.startArchiving}}
+      @label="archive_processes.start_button"
+      @icon="box-archive"
+      class="btn-primary"
+    />
+
+  Runs the article archiving process (discourse-archiving plugin)
 </div>
 
-<DButton
-    @action={{this.startArchiving}}
-    @label="archive_processes.start_button"
-    @icon="file-archive"
-    class="btn-primary"
-  />

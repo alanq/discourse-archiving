@@ -4,7 +4,8 @@ module DiscourseArchiving
       # Using Internet Archive's Ruby gem
       # gem 'internetarchive'
       
-      prefix = SiteSetting.archiving_prefix.blank? '' : "#{SiteSetting.archiving_prefix}-"
+      prefix = SiteSetting.archiving_prefix.blank? ? '' :
+                "#{SiteSetting.archiving_prefix}-"
       identifier = "#{prefix}#{post.id}-#{post.topic.slug}"
       
       # TODO set creator to post author name?
