@@ -6,7 +6,7 @@ export default class PluginsDiscourseArchiving extends Component {
   @action
   startArchiving() {
     // This is what runs when the button is clicked
-    ajax("/admin/archive_process", {
+    ajax("/admin/archive_processes", {
       type: "POST",
     }).then(() => {
       // handle success
